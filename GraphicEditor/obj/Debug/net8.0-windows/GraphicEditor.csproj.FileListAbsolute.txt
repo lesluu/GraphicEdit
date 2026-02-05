@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\bin\Debug\net8.0-windows\GraphicEditor.exe
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\bin\Debug\net8.0-windows\GraphicEditor.deps.json
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\bin\Debug\net8.0-windows\GraphicEditor.runtimeconfig.json
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\bin\Debug\net8.0-windows\GraphicEditor.dll
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\bin\Debug\net8.0-windows\GraphicEditor.pdb
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.AssemblyInfo.cs
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.dll
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\refint\GraphicEditor.dll
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.pdb
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\GraphicEditor.genruntimeconfig.cache
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0-windows\ref\GraphicEditor.dll

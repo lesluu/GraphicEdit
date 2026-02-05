@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|c:\\users\\user\\desktop\\game\\graphiceditor\\graphiceditor\\valuedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|solutionrelative:graphiceditor\\valuedialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|c:\\users\\user\\desktop\\game\\graphiceditor\\graphiceditor\\newfiledialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|solutionrelative:graphiceditor\\newfiledialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|c:\\users\\user\\desktop\\game\\graphiceditor\\graphiceditor\\graphiceditor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|solutionrelative:graphiceditor\\graphiceditor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|c:\\users\\user\\desktop\\game\\graphiceditor\\graphiceditor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|solutionrelative:graphiceditor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|c:\\users\\user\\desktop\\game\\graphiceditor\\graphiceditor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|solutionrelative:graphiceditor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|c:\\users\\user\\desktop\\game\\graphiceditor\\graphiceditor\\newcanvasdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C718773-3C72-43E2-9660-4EBA500BD577}|GraphicEditor\\GraphicEditor.csproj|solutionrelative:graphiceditor\\newcanvasdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GraphicEditor",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\GraphicEditor.csproj",
+              "RelativeDocumentMoniker": "GraphicEditor\\GraphicEditor.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\GraphicEditor.csproj",
+              "RelativeToolTip": "GraphicEditor\\GraphicEditor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T12:25:52.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NewFileDialog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\NewFileDialog.cs",
+              "RelativeDocumentMoniker": "GraphicEditor\\NewFileDialog.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\NewFileDialog.cs",
+              "RelativeToolTip": "GraphicEditor\\NewFileDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:17:22.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValueDialog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\ValueDialog.cs",
+              "RelativeDocumentMoniker": "GraphicEditor\\ValueDialog.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\ValueDialog.cs",
+              "RelativeToolTip": "GraphicEditor\\ValueDialog.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:11:30.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NewCanvasDialog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\NewCanvasDialog.cs",
+              "RelativeDocumentMoniker": "GraphicEditor\\NewCanvasDialog.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\NewCanvasDialog.cs",
+              "RelativeToolTip": "GraphicEditor\\NewCanvasDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:10:53.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\MainForm.cs",
+              "RelativeDocumentMoniker": "GraphicEditor\\MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\MainForm.cs",
+              "RelativeToolTip": "GraphicEditor\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:09:31.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\Program.cs",
+              "RelativeDocumentMoniker": "GraphicEditor\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\game\\GraphicEditor\\GraphicEditor\\Program.cs",
+              "RelativeToolTip": "GraphicEditor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:08:23.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

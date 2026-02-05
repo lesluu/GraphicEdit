@@ -1,0 +1,4 @@
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0\GraphicEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0\GraphicEditor.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0\GraphicEditor.AssemblyInfo.cs
+C:\Users\User\Desktop\game\GraphicEditor\GraphicEditor\obj\Debug\net8.0\GraphicEditor.csproj.CoreCompileInputs.cache
